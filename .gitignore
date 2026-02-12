@@ -1,0 +1,40 @@
+# Visual Studio 2015+ 通用忽略规则
+## 编译中间文件
+ipch/
+*.sdf
+*.ipch
+*.pch
+*.pdb
+*.idb
+*.obj
+*.ilk
+*.res
+*.tlog
+*.log
+*.lastbuildstate
+*.lib
+*.exp
+*.dll
+*.exe
+*.manifest
+*.suo
+*.user
+*.aps
+*.ncb
+*.opensdf
+*.vc.db
+*.vc.opendb
+
+## VS 配置文件夹
+.vs/
+bin/
+obj/
+Debug/
+Release/
+x64/
+ARM64/
+
+## MFC 专属临时文件
+*.bsc
+*.map
+*.plg
